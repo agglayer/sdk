@@ -1,5 +1,5 @@
 blockExoticSubdeps: true
-minimumReleaseAge: 1440
+minimumReleaseAge: 20160
 minimumReleaseAgeExclude:
   - '@polygonlabs/*'
   - '@maticnetwork/*'
