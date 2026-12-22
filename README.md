@@ -1,5 +1,9 @@
 # AggLayer SDK
 
+> [!IMPORTANT]
+> **This repository has moved.** The code of `@agglayer/sdk` now lives in the [`sdk/`](https://github.com/agglayer/aggkit/tree/develop/sdk) folder of [agglayer/aggkit](https://github.com/agglayer/aggkit), and new versions of the package are published from there. This repository is no longer developed and will be archived: open issues and pull requests in agglayer/aggkit.
+> The package name and the way you install it do not change: `npm install @agglayer/sdk`.
+
 [![License: Source Available](https://img.shields.io/badge/License-Source%20Available-blue.svg?style=flat-square)](./LICENSE-SOURCE-AVAILABLE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-4.9+-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
 [![Node.js](https://img.shields.io/badge/Node.js-18+-green?style=flat-square&logo=node.js)](https://nodejs.org/)
